@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const prices = [100, 200, 300, 400];
+
+console.log("Sử dụng vòng lặp for...of:");
+for (const price of prices) {
+    console.log(price);
+}
+console.log("Sử dụng vòng lặp for...in:");
+for (const index in prices) {
+    console.log("Vị trí:", index, "Giá trị:", prices[index]);
+}
+console.log("Sử dụng vòng lặp for truyền thống để tính tổng các phần tử ở vị trí chẵn:");
+let sum = 0;
+for (let i = 0; i < prices.length; i += 2) {
+    sum += prices[i];
+}
+console.log("Tổng các phần tử ở vị trí chẵn:", sum);
+    </script>
+</body>
+</html>

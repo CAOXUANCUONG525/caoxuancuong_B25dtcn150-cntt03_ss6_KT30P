@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    let namestudentString = "Quý, Nam, Lan, Hùng, Nam";
+const students = namestudentString.split(", ").map(name => name.trim());
+console.log("Mảng students:", students);
+students.reverse();
+console.log("Mảng students sau khi đảo ngược:", students);
+if (students.includes("Lan")) {
+    console.log("Tên Lan tồn tại trong mảng");
+}
+else {
+    console.log("Tên Lan không tồn tại trong mảng");
+}
+const firstIndexOfNam = students.indexOf("Nam");
+console.log("Vị trí (index) đầu tiên của tên 'Nam' trong mảng:", firstIndexOfNam);
+const lastIndexOfNam = students.lastIndexOf("Nam");
+console.log("Vị trí (index) cuối cùng của tên 'Nam' trong mảng:", lastIndexOfNam);
+students.splice(2, 1);
+console.log("Mảng students sau khi xóa tên ở vị trí index 2:", students);
+
+
+    </script>
+    
+</body>
+</html>
